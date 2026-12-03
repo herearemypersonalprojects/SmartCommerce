@@ -51,6 +51,7 @@ continuous deployment, and production monitoring.
 - Provide near real-time product indexing and full-text search.
 - Implement polyglot persistence using PostgreSQL, Cassandra,
   and Elasticsearch.
+- Implement distributed caching using Redis.
 - Develop a responsive frontend using React and Redux.
 - Implement reliable distributed data processing.
 - Automate application building, testing, and deployment.
@@ -119,6 +120,7 @@ continuous deployment, and production monitoring.
 | Spring Framework | Dependency injection and application infrastructure |
 | Spring MVC | RESTful Web Services |
 | Spring Data JPA | Relational database access |
+| Spring Data Redis | Redis integration and distributed caching |
 | Hibernate | Object-relational mapping |
 | Spring Data Cassandra | Cassandra integration |
 | Spring Data Elasticsearch | Elasticsearch integration |
@@ -151,6 +153,7 @@ continuous deployment, and production monitoring.
 | PostgreSQL | Product and order persistence |
 | Apache Cassandra | Distributed activity and event history storage |
 | Elasticsearch | Product indexing and full-text search |
+| Redis | Distributed caching and high-speed data access |
 | Apache Kafka | Event streaming and distributed messaging |
 | Kafka KRaft | Kafka metadata and cluster management |
 | Flyway | Database schema versioning and migration |
@@ -218,6 +221,7 @@ communication between independent microservices.
 - Independent microservice deployment.
 - Database per Service.
 - Polyglot Persistence.
+- Distributed caching using Redis.
 - Synchronous communication through REST APIs.
 - Asynchronous communication through Apache Kafka.
 - Eventual Consistency where appropriate.
@@ -299,7 +303,7 @@ The domain layer must remain independent from external
 frameworks and infrastructure technologies.
 
 It must not depend on Spring Boot, Hibernate, PostgreSQL,
-Cassandra, Elasticsearch, Kafka, or HTTP APIs.
+Cassandra, Elasticsearch, Redis, Kafka, or HTTP APIs.
 
 ### Application
 
@@ -329,6 +333,7 @@ Responsibilities:
 - Kafka consumers.
 - Kafka producers.
 - Database repositories.
+- Redis cache implementations.
 - JPA entities.
 - Elasticsearch documents.
 - Cassandra persistence models.
